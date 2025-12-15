@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-void-black text-white antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-border {
+    @apply border border-white/10;
+  }
+
+  .glass-effect {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.02);
+  }
+
+  .text-gradient-yellow {
+    @apply bg-gradient-to-r from-prism-yellow to-yellow-300 bg-clip-text text-transparent;
+  }
+
+  .glow-yellow {
+    box-shadow: 0 0 40px rgba(243, 230, 143, 0.3);
+  }
+
+  .glow-cyan {
+    box-shadow: 0 0 30px rgba(74, 242, 234, 0.25);
+  }
+
+  .glow-pink {
+    box-shadow: 0 0 30px rgba(239, 169, 182, 0.25);
+  }
+}
